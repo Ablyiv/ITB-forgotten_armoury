@@ -18,7 +18,7 @@ So many questions and this mod is here to answer them all. Introducing the Forgo
 Current Version 1.5
 Last Update: 17.08.2025
 
-Credit: Huge thanks to Generic for his custom sprite work.
+Credit: Huge thanks to Generic for her custom sprite work.
 
 #### Grid Engineers
 Old civilian mechs tasked with maintaining the grid. Have since been repurposed to use their energy generation in more destructive ways.
