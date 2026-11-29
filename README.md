@@ -3,15 +3,17 @@ Ever wanted to use "The Big One"? Has Psionic Receiver any use? Did you know the
 So many questions and this mod is here to answer them all. Introducing the Forgotten Armoury containing 12 squads equipped with 68 pieces of non-starting gear which could previously only be obtained during a run.
 
 ![alt text](ForgottenArmoury.png)
-Features of this mod
 
-    12 squads all with their own themes and synergies to make their gear shine
-    Many unique strategic challenges like defending with mostly shields or blowing up ones own mechs for damage
-    Squads are (should be?) mostly balanced to match the power level of the base game
-    Almost every piece of non-starting gear is used. If you have a favorite weapon than you will find it here
-    Weaker weapons get paired with one-use gear or passives to create fun mechs
-    Most mechs are designed to also be useful for custom or random squads
-    One exclusive weapon and two exclusive passives which aren´t obtainable in normal gameplay
+### Features
+
+- 12 squads all with their own themes and synergies to make their gear shine
+- Many unique strategic challenges like defending with mostly shields or blowing up ones own mechs for damage
+- Squads are (should be?) mostly balanced to match the power level of the base game
+- Almost every piece of non-starting gear is used. If you have a favorite weapon than you will find it here
+- Weaker weapons get paired with one-use gear or passives to create fun mechs
+- Most mechs are designed to also be useful for custom or random squads
+- One exclusive weapon and two exclusive passives which aren´t obtainable in normal gameplay
+    
 
 Current Version 1.5
 Last Update: 17.08.2025
